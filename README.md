@@ -1,2 +1,2 @@
-#welcome to git fundamentals
+#welcome to git fundamental
 ##Your Stage
